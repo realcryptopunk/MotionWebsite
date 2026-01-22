@@ -3,7 +3,7 @@ import { Hero } from "@/components/hero";
 import { Features } from "@/components/features";
 import { AppShowcase } from "@/components/app-showcase";
 import { AICaddie } from "@/components/ai-caddie";
-import { SwingAnalysis } from "@/components/swing-analysis";
+import { Community } from "@/components/community";
 import { Achievements } from "@/components/achievements";
 import { Footer } from "@/components/footer";
 
@@ -14,8 +14,8 @@ export default function Home() {
       <Hero />
       <Features />
       <AppShowcase />
-      <SwingAnalysis />
       <AICaddie />
+      <Community />
       <Achievements />
       <Footer />
     </main>

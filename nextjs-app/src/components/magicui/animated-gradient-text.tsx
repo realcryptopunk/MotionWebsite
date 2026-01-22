@@ -13,7 +13,7 @@ export function AnimatedGradientText({
   return (
     <span
       className={cn(
-        "inline animate-gradient bg-gradient-to-r from-[#2ecc71] via-[#27ae60] to-[#2ecc71] bg-[length:var(--bg-size)_100%] bg-clip-text text-transparent",
+        "inline animate-gradient bg-gradient-to-r from-[#A96BFF] via-[#0AE38D] to-[#A96BFF] bg-[length:var(--bg-size)_100%] bg-clip-text text-transparent",
         className
       )}
       style={{ "--bg-size": "400%" } as React.CSSProperties}

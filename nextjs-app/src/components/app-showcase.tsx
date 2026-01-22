@@ -7,11 +7,12 @@ import { BlurFade } from "./magicui/blur-fade";
 import { BorderBeam } from "./magicui/border-beam";
 
 const screens = [
-  { src: "/app_screenshot.png", alt: "Home Dashboard", label: "Dashboard" },
-  { src: "/IMG_4073.PNG", alt: "Swing Analysis", label: "Analysis" },
-  { src: "/IMG_4072.PNG", alt: "AI Caddie", label: "AI Caddie" },
-  { src: "/IMG_4074.PNG", alt: "Detailed Metrics", label: "Metrics" },
-  { src: "/IMG_4070.PNG", alt: "Achievements", label: "Rewards" },
+  { src: "/simulator_screenshot_8A86C8EF-C56D-48DA-889E-0F5BF9536B5A.png", alt: "Home Dashboard", label: "Dashboard" },
+  { src: "/simulator_screenshot_FB4B65BB-E11C-4AE9-B4EF-E403E7E6381C.png", alt: "Course Learning Path", label: "Courses" },
+  { src: "/simulator_screenshot_AFDE86FC-FD12-4198-A66D-51EE9E23FEFA.png", alt: "Paper Trading", label: "Paper Trading" },
+  { src: "/simulator_screenshot_2F18D05B-E7AB-49DD-ABC0-A0A666C4E7AE.png", alt: "AI Expert Coaches", label: "AI Experts" },
+  { src: "/simulator_screenshot_FBD2677B-A93C-443E-8FBE-02FE237AB73B.png", alt: "Financial Tools", label: "Tools" },
+  { src: "/simulator_screenshot_02E4C22C-95F3-4378-9576-23E91B6CD4FD.png", alt: "Profile & Progress", label: "Profile" },
 ];
 
 function PhoneMockup({
@@ -34,7 +35,7 @@ function PhoneMockup({
       className={`relative flex-shrink-0 ${featured ? 'z-10' : 'z-0'}`}
     >
       <div className={`relative ${featured ? 'w-[260px] md:w-[300px]' : 'w-[200px] md:w-[240px] opacity-60 hover:opacity-100 transition-opacity'}`}>
-        <div className={`relative overflow-hidden rounded-[2.5rem] border-[6px] border-neutral-800 bg-black shadow-2xl ${featured ? 'glow-green' : ''}`}>
+        <div className={`relative overflow-hidden rounded-[2.5rem] border-[6px] border-neutral-800 bg-black shadow-2xl ${featured ? 'glow-purple' : ''}`}>
           {/* Notch */}
           <div className="absolute top-0 left-1/2 z-20 h-6 w-24 -translate-x-1/2 rounded-b-2xl bg-black" />
 
@@ -65,7 +66,7 @@ export function AppShowcase() {
   const x = useTransform(scrollYProgress, [0, 1], ["5%", "-5%"]);
 
   return (
-    <section ref={containerRef} className="relative py-24 overflow-hidden">
+    <section id="how-it-works" ref={containerRef} className="relative py-24 overflow-hidden">
       {/* Background gradient */}
       <div className="absolute inset-0 bg-gradient-to-b from-transparent via-primary/5 to-transparent" />
 
@@ -82,11 +83,11 @@ export function AppShowcase() {
             </motion.span>
             <h2 className="mb-4 text-3xl font-bold text-white md:text-5xl">
               Every Screen, Crafted for{" "}
-              <span className="text-primary">Performance</span>
+              <span className="text-primary">Learning</span>
             </h2>
             <p className="mx-auto max-w-2xl text-lg text-muted">
-              A seamless experience from swing capture to detailed analysis,
-              all designed to help you improve faster.
+              From lessons to practice tools, every feature is designed to make
+              financial education engaging and effective.
             </p>
           </div>
         </BlurFade>
@@ -100,7 +101,7 @@ export function AppShowcase() {
                 src={screen.src}
                 alt={screen.alt}
                 delay={idx * 0.15}
-                featured={idx === 1}
+                featured={idx === 2}
               />
             ))}
           </div>
@@ -123,8 +124,8 @@ export function AppShowcase() {
               transition={{ delay: 0.9 + idx * 0.1 }}
               className="flex items-center gap-2"
             >
-              <div className={`w-2 h-2 rounded-full ${idx === 1 ? 'bg-primary' : 'bg-white/30'}`} />
-              <span className={`text-sm ${idx === 1 ? 'text-white font-medium' : 'text-muted'}`}>
+              <div className={`w-2 h-2 rounded-full ${idx === 2 ? 'bg-primary' : 'bg-white/30'}`} />
+              <span className={`text-sm ${idx === 2 ? 'text-white font-medium' : 'text-muted'}`}>
                 {screen.label}
               </span>
             </motion.div>

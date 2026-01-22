@@ -15,7 +15,7 @@ export interface ShimmerButtonProps
 }
 
 export function ShimmerButton({
-  shimmerColor = "#2ecc71",
+  shimmerColor = "#A96BFF",
   shimmerSize = "0.1em",
   shimmerDuration = "2s",
   borderRadius = "100px",

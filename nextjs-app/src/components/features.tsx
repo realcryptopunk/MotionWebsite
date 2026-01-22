@@ -2,57 +2,70 @@
 
 import { BentoCard, BentoGrid } from "./magicui/bento-grid";
 import { BlurFade } from "./magicui/blur-fade";
-import { Scan, Target, TrendingUp, Video, Zap } from "lucide-react";
+import { BookOpen, GraduationCap, Bot, Trophy, Calculator, TrendingUp } from "lucide-react";
 
 const features = [
   {
-    Icon: Scan,
-    name: "3D Swing Analysis",
+    Icon: BookOpen,
+    name: "Interactive Lessons",
     description:
-      "Advanced LiDAR and Computer Vision technology captures every detail of your swing in real-time 3D. Get frame-by-frame breakdown of your technique.",
+      "Bite-sized lessons with engaging slide types — quick facts, quizzes, key takeaways. Learn at your own pace with content that sticks.",
     colSpan: 2,
     background: (
       <div className="absolute inset-0 bg-gradient-to-br from-primary/20 via-transparent to-transparent" />
     ),
   },
   {
-    Icon: Target,
-    name: "Handicap Tracking",
+    Icon: GraduationCap,
+    name: "Course Library",
     description:
-      "Monitor your handicap progression with detailed statistics. See how each practice session impacts your overall game performance.",
+      "Structured courses on investing basics, budgeting, credit building, and more. From beginner to confident.",
     colSpan: 1,
     background: (
-      <div className="absolute right-4 top-4 text-6xl font-bold text-primary/10">
-        13
+      <div className="absolute right-4 top-4 text-5xl font-bold text-primary/10">
+        50+
       </div>
     ),
   },
   {
-    Icon: Video,
-    name: "Pro Drills Library",
+    Icon: Bot,
+    name: "AI Expert Coaches",
     description:
-      "Access hundreds of guided video drills designed by PGA professionals. Practice routines tailored to your skill level.",
+      "Get personalized guidance from AI specialists — Crypto Pro, Tax Pro, Investment Pro, and more. Your 24/7 financial advisors.",
     colSpan: 1,
     background: (
       <div className="absolute inset-0 bg-gradient-to-tr from-transparent via-primary/5 to-primary/10" />
     ),
   },
   {
-    Icon: TrendingUp,
-    name: "Progress Tracking",
+    Icon: Trophy,
+    name: "Gamification System",
     description:
-      "Visualize your improvement over time with detailed charts and metrics. Track consistency, power, and accuracy across all your sessions.",
+      "Earn XP, collect coins, build streaks, unlock achievements, and climb leaderboards. Learning finance has never been this fun.",
     colSpan: 2,
     background: (
       <div className="absolute bottom-0 left-0 right-0 h-32 bg-gradient-to-t from-primary/10 to-transparent" />
     ),
   },
   {
-    Icon: Zap,
-    name: "Instant Feedback",
+    Icon: Calculator,
+    name: "Practice Tools",
     description:
-      "Receive real-time suggestions powered by AI. Our algorithms analyze thousands of pro swings to provide actionable tips instantly.",
+      "Paper trading simulator, budget planners, FIRE calculator, and interactive exercises. Apply what you learn risk-free.",
     colSpan: 1,
+    background: (
+      <div className="absolute right-4 bottom-4 text-6xl text-primary/10">$</div>
+    ),
+  },
+  {
+    Icon: TrendingUp,
+    name: "Progress Tracking",
+    description:
+      "Visual skill trees, completion tracking, and streak goals. Watch yourself grow from Financial Newbie to Money Master.",
+    colSpan: 2,
+    background: (
+      <div className="absolute inset-0 bg-gradient-to-br from-transparent to-primary/10" />
+    ),
   },
 ];
 
@@ -63,17 +76,17 @@ export function Features() {
         <BlurFade delay={0.1}>
           <div className="mb-12 text-center">
             <h2 className="mb-4 text-3xl font-bold text-white md:text-5xl">
-              Your Pocket Swing Coach
+              Your Pocket Finance Coach
             </h2>
             <p className="mx-auto max-w-2xl text-lg text-muted">
-              Everything you need to analyze, improve, and master your golf swing
-              in one powerful app.
+              Everything you need to learn, practice, and master personal finance
+              — all in one gamified app.
             </p>
           </div>
         </BlurFade>
 
         <BentoGrid className="lg:grid-cols-3">
-          {features.map((feature, idx) => (
+          {features.map((feature) => (
             <BentoCard
               key={feature.name}
               {...feature}

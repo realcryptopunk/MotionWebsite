@@ -8,14 +8,14 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  title: "SwingPro AI - Master Your Golf Swing",
+  title: "Motion - Master Money Skills. Level Up Your Financial Life.",
   description:
-    "Professional swing analysis powered by 3D AI, LiDAR, and Computer Vision. Get instant feedback and personalized drills to improve your game.",
-  keywords: ["golf", "swing analysis", "AI", "golf training", "swing coach"],
+    "A gamified financial education app that teaches money concepts through interactive lessons, quizzes, and courses. Learn budgeting, investing, credit scores, and more with XP, coins, streaks, and achievements.",
+  keywords: ["financial education", "money app", "budgeting", "investing", "personal finance", "gamified learning", "financial literacy"],
   openGraph: {
-    title: "SwingPro AI - Master Your Golf Swing",
+    title: "Motion - Master Money Skills. Level Up Your Financial Life.",
     description:
-      "Professional swing analysis powered by 3D AI, LiDAR, and Computer Vision.",
+      "Learn personal finance through play. Interactive lessons, AI coaching, and gamification make mastering money fun.",
     type: "website",
   },
 };

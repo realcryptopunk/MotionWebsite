@@ -1,6 +1,7 @@
 "use client";
 
 import { motion } from "framer-motion";
+import Image from "next/image";
 import Link from "next/link";
 
 export function Navigation() {
@@ -11,19 +12,16 @@ export function Navigation() {
       transition={{ duration: 0.5, ease: "easeOut" }}
       className="fixed top-4 left-1/2 z-50 -translate-x-1/2"
     >
-      <div className="glass flex items-center gap-6 rounded-full px-6 py-3">
+      <div className="glass flex items-center gap-6 rounded-full px-4 py-2 md:px-6 md:py-3">
         <Link href="/" className="flex items-center gap-2">
-          <div className="flex h-8 w-8 items-center justify-center rounded-full bg-primary">
-            <svg
-              className="h-5 w-5 text-black"
-              fill="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <circle cx="12" cy="12" r="3" />
-              <path d="M12 2v4M12 18v4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4M4.93 19.07l2.83-2.83M16.24 7.76l2.83-2.83" stroke="currentColor" strokeWidth="2" strokeLinecap="round" />
-            </svg>
-          </div>
-          <span className="text-lg font-semibold text-white">SwingPro AI</span>
+          <Image
+            src="/Logo.png"
+            alt="Motion"
+            width={120}
+            height={40}
+            className="h-8 w-auto md:h-10"
+            priority
+          />
         </Link>
 
         <div className="hidden items-center gap-6 md:flex">
@@ -34,18 +32,18 @@ export function Navigation() {
             Features
           </Link>
           <Link
-            href="#reviews"
+            href="#how-it-works"
             className="text-sm text-muted transition-colors hover:text-white"
           >
-            Reviews
+            How It Works
           </Link>
         </div>
 
         <Link
           href="#download"
-          className="ml-2 rounded-full bg-white px-4 py-2 text-sm font-medium text-black transition-all hover:bg-white/90"
+          className="ml-2 rounded-full gradient-purple px-4 py-2 text-sm font-medium text-white transition-all hover:opacity-90"
         >
-          Download App
+          Get the App
         </Link>
       </div>
     </motion.nav>
